@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buckler Insurance - Comprehensive personal and commercial insurance coverage in Richmond Hill since 1959">
+    <title>Buckler Insurance Service | Trusted Insurance Brokers in Ontario</title>
+    <style>
+        :root {
+            --primary: #000000;  /* Dark blue */
+            --secondary: #f1642f; /* Orange */
+            --accent: #ffffff;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--primary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--secondary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--secondary);
+        }
+        .hero {
+            background: linear-gradient(rgba(27,46,89,0.8), rgba(27,46,89,0.8)), url('https://bucklerins.com/wp-content/uploads/2025/04/umbrella-liability-insurance-concept.webp');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #e05a2a;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(241,100,47,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--primary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--secondary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Buckler <span>Insurance</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Comprehensive Personal and Commercial Insurance Coverage</h2>
+            <p>Save time and money with our complete range of insurance products all on one convenient platform</p>
+            <a href="tel:+19058893616" class="btn">Get a Free Quote</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Comprehensive Guide to Auto Insurance Ontario Canada: Protecting Drivers and Vehicles</h1>
+
+<p>
+For drivers across the province, obtaining reliable <a href="https://bucklerins.com/auto-insurance/" title="auto insurance ontario canada">auto insurance Ontario Canada</a> is essential for legal compliance, financial protection, and peace of mind. Buckler Insurance offers a wide range of auto insurance solutions tailored to the needs of Ontario drivers, providing coverage that protects vehicles, passengers, and third parties. With the rising costs of vehicle repairs, medical expenses, and potential liabilities, having the right auto insurance policy ensures that drivers are prepared for unforeseen events while maintaining compliance with Ontario’s mandatory insurance laws.
+</p>
+        <img src="https://bucklerins.com/wp-content/uploads/2022/06/commercial-insurance-company.jpg" alt="Insurance services" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+            </div>
+<h2>Why Auto Insurance is Mandatory in Ontario</h2>
+<p>
+Ontario law requires all drivers to carry auto insurance to legally operate a vehicle. Mandatory coverage includes third-party liability, accident benefits, direct compensation-property damage (DC-PD), and uninsured automobile coverage. Liability coverage protects drivers if they are at fault in an accident, while accident benefits provide medical and rehabilitation coverage for injuries sustained in a collision. Direct compensation-property damage covers damages to your vehicle caused by another insured driver, and uninsured automobile coverage protects against accidents involving uninsured drivers. Buckler Insurance ensures clients have the appropriate coverage levels to meet legal requirements and protect their financial interests.
+</p>
+
+<h2>Types of Auto Insurance Coverage</h2>
+<p>
+Auto insurance policies in Ontario can include a variety of coverage options depending on individual needs. Common types of coverage include:
+</p>
+
+<ul>
+  <li><strong>Liability Coverage:</strong> Mandatory coverage that protects against injury or property damage to others caused by your vehicle.</li>
+  <li><strong>Accident Benefits:</strong> Covers medical expenses, rehabilitation, income replacement, and other benefits in case of injury in a collision, regardless of fault.</li>
+  <li><strong>Collision Coverage:</strong> Protects your vehicle from damage resulting from collisions with other vehicles or objects.</li>
+  <li><strong>Comprehensive Coverage:</strong> Covers damage to your vehicle from non-collision events such as theft, vandalism, or natural disasters.</li>
+  <li><strong>Specified Perils:</strong> Optional coverage for specific risks such as fire, hail, or flood.</li>
+  <li><strong>Rental Car Coverage:</strong> Provides coverage for rental vehicles while your own car is being repaired after an accident.</li>
+</ul>
+
+<p>
+Buckler Insurance helps clients choose coverage combinations that align with their driving habits, vehicle type, and budget, ensuring comprehensive protection.
+</p>
+
+<h2>Factors Affecting Auto Insurance Premiums</h2>
+<p>
+Insurance premiums in Ontario are influenced by several factors, including the driver’s age, driving history, vehicle type, location, and chosen coverage levels. High-risk drivers, such as those with multiple traffic violations or a history of accidents, typically face higher premiums. Conversely, vehicles with advanced safety features may qualify for discounts. Buckler Insurance evaluates these factors to provide customized quotes that balance affordability with adequate coverage.
+</p>
+
+<h2>Ways to Save on Auto Insurance</h2>
+<p>
+Ontario drivers can reduce their auto insurance costs through various strategies. These include bundling policies, maintaining a clean driving record, taking defensive driving courses, and choosing higher deductibles. Buckler Insurance works with clients to identify applicable discounts and cost-saving measures without compromising coverage quality, helping drivers maximize their value while staying protected.
+</p>
+
+<h2>Benefits of Choosing a Reputable Insurance Provider</h2>
+<p>
+Selecting a trusted insurance provider is crucial for reliable coverage and responsive customer service. A reputable company offers clear policy terms, guidance through claims, and ongoing support. Buckler Insurance has built a strong reputation in Ontario for providing personalized service, helping drivers understand coverage options, and supporting them throughout the claims process to ensure a smooth and efficient experience.
+</p>
+
+<h2>Claims Process in Ontario</h2>
+<p>
+Filing an auto insurance claim in Ontario involves notifying your provider promptly after an accident or incident. This includes documenting damages, providing a police report if necessary, and cooperating with an adjuster to assess the loss. Buckler Insurance guides clients through the claims process, providing support and advice to ensure timely resolution and minimal stress for the policyholder.
+</p>
+
+<h2>Maintaining Affordable Auto Insurance</h2>
+<p>
+Maintaining affordable auto insurance requires proactive management. Drivers should regularly review their coverage, consider policy adjustments, and implement safe driving practices to minimize risk. Buckler Insurance offers expert advice to help clients maintain competitive premiums while ensuring that all necessary protections remain in place.
+</p>
+
+<h2>Advantages of Comprehensive Auto Insurance</h2>
+<p>
+Comprehensive auto insurance goes beyond legal compliance; it protects your vehicle, passengers, and financial well-being in a variety of scenarios. Whether facing collisions, theft, or natural disasters, having the right coverage ensures that drivers are not financially burdened by unforeseen events. Buckler Insurance provides tailored solutions that balance coverage, cost, and peace of mind, helping drivers feel confident on Ontario roads.
+</p>
+
+<h2>Conclusion</h2>
+<p>
+Auto insurance in Ontario Canada is a critical component of responsible vehicle ownership. Partnering with a trusted provider like Buckler Insurance ensures access to comprehensive policies, competitive rates, and reliable claims support. Understanding the types of coverage, factors influencing premiums, and strategies for savings helps drivers protect themselves, their vehicles, and their finances while remaining compliant with Ontario’s insurance requirements.
+</p>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Insurance Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-car"></i>
+                <h3>Auto Insurance</h3>
+                <p>Comprehensive coverage options for all types of vehicles at competitive rates.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-home"></i>
+                <h3>Home Insurance</h3>
+                <p>Protect your property with customizable homeowners and renters insurance.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-user-tie"></i>
+                <h3>Life Insurance</h3>
+                <p>Financial security solutions for you and your family's future.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-building"></i>
+                <h3>Commercial Insurance</h3>
+                <p>Tailored coverage for businesses of all sizes across various industries.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-umbrella"></i>
+                <h3>Liability Insurance</h3>
+                <p>Protection against claims resulting from injuries and damage to people or property.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-truck"></i>
+                <h3>Commercial Auto</h3>
+                <p>Specialized coverage for business vehicles and fleets.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">Our insurance experts are ready to help you find the perfect coverage for your needs.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> +1 (905) 889-3616</p>
+                <p><strong>Email:</strong> info@bucklerins.com</p>
+                <p><strong>Address:</strong> 1 West Pearce St #300, Richmond Hill, ON L4B 3K3, Canada</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:+19058893616" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d11516.227975641857!2d-79.4240637!3d43.8131772!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b2cf53f2f191d%3A0x1f78fec16364e6de!2sBuckler%20Insurance%20Service%20Limited!5e0!3m2!1sen!2s!4v1735373153893!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Buckler</h3>
+                    <p>Trusted insurance brokers serving Ontario since 1959 with personalized service and comprehensive coverage options.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Insurance Services</h3>
+                    <p>Auto Insurance</p>
+                    <p>Home Insurance</p>
+                    <p>Commercial Insurance</p>
+                    <p>Life Insurance</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>+1 (905) 889-3616</p>
+                    <p>info@bucklerins.com</p>
+                    <p>1 West Pearce St #300</p>
+                    <p>Richmond Hill, ON</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Buckler Insurance Service Limited. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
